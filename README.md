@@ -48,10 +48,11 @@ Mariachii PC is an experimental NX2 emulator for desktop computers, related to [
 
 ### Requirements
 
-- 64-bit Windows 10/11 or Linux
+- 64-bit Linux
 - x86-64 CPU with AVX2
 - GPU and driver with Vulkan 1.3 support
 - 8 GB RAM minimum (16 GB recommended)
+- Windows coming soon
 
 ### Installation
 
