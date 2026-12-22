@@ -2,7 +2,7 @@
 
 # Mariachii PC
 
-![Platform](https://img.shields.io/badge/platform-Linux-blue)
+![Platform](https://img.shields.io/badge/Platform-Linux-blue)
 ![Graphics](https://img.shields.io/badge/graphics-Vulkan%201.3-red)
 ![Emulation](https://img.shields.io/badge/emulation-HLE-purple)
 ![License](https://img.shields.io/badge/license-GPL--3.0-green)
