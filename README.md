@@ -24,7 +24,7 @@
 - **Do not share or request** games, firmware, keys or circumvention guides here.
 
 ---
-##Notes
+## Notes
 
 Known bugs Art does not work and auto updates does not work
 
