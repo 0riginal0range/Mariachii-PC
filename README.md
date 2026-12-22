@@ -7,7 +7,7 @@
 ![Emulation](https://img.shields.io/badge/emulation-HLE-purple)
 ![License](https://img.shields.io/badge/license-GPL--3.0-green)
 
-**Open-source Switch 2 (NX2) emulation for PC**
+**Switch 2 (NX2) emulation for PC**
 
 [Compatibility](#compatibility) · [Getting started](#getting-started) · [Building](#building-from-source) · [Contributing](#contributing) · [License](#license)
 
@@ -62,23 +62,8 @@ Mariachii PC is an experimental NX2 emulator for desktop computers, related to [
 
 Back up your `save/` folder before testing a new build.
 
-## Building from source
-
-You need Git, CMake, a C++20 compiler and the Vulkan SDK.
-
-```bash
-git clone --recursive https://github.com/<your-username>/<your-repo>.git
-cd <your-repo>
-cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
-cmake --build build --config Release --parallel
-```
-
-## Contributing
-
-Pull requests are welcome. Describe what you changed and how you tested it. For performance work, include your CPU, GPU, driver version and before-and-after measurements. Never commit game files, keys or private saves.
-
 ## License
 
 Mariachii PC is free software under the [GNU General Public License v3.0](LICENSE), provided without warranty. Third-party components keep their own licences.
 
-All trademarks belong to their respective owners. Mariachii PC is not affiliated with, sponsored by or endorsed by Nintendo.
+All trademarks belong to their respective owners. Mariachii PC is not affiliated with, sponsored by or endorsed by Nintendo or Sony.
