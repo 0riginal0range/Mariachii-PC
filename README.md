@@ -26,7 +26,7 @@
 ---
 ## Known bugs
 
-Art does not work and auto updates does not work
+[Fixed] Art does not work and auto updates does not work
 
 ## About
 
