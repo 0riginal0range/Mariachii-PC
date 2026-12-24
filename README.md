@@ -30,7 +30,7 @@
 
 ## About
 
-Mariachii PC is an experimental NX2 emulator for desktop computers, related to [PS5_Mariachii](https://github.com/mihawk-99/PS5_Mariachii) by mihawk-99. It is not a fork of Lichii or any Yuzu-derived project. See `NOTICE.md` for third-party components and credits.
+Mariachii PC is an experimental NX2 emulator for desktop computers, related to [PS5_Mariachii](https://github.com/mihawk-99/PS5_Mariachii) by mihawk-99. It is not a fork of Lichii or any Yuzu-derived project.
 
 ## Architecture
 
